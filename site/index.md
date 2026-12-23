@@ -80,6 +80,19 @@ description: "MRBS is a free, open-source, web-based meeting room booking system
   </div>
 </section>
 
+<section class="section-band" id="sponsorship">
+  <div>
+    <p class="eyebrow">Sponsorship</p>
+    <h2>Support the project.</h2>
+  </div>
+  <div>
+    <p>If you feel able/willing to sponsor the project, the team would be very grateful. Sponsorship helps cover MRBS running costs, such as developer tools and AI subscriptions. The maintainers decide together how it’s spent.</p>
+    <div class="actions">
+      <a class="button button-secondary" href="https://github.com/sponsors/meeting-room-booking-system">Sponsor MRBS</a>
+    </div>
+  </div>
+</section>
+
 <section class="section-band">
   <div>
     <p class="eyebrow">Contact</p>
